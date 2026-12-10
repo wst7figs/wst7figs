@@ -16,4 +16,4 @@ CEO of West Technologies. I build software that runs companies.
 
 TypeScript · Python · Next.js · Postgres · Claude · Vercel
 
-[luanwest.com](https://luanwest.com) · [X](https://x.com/WST7FIGS) · [Instagram](https://www.instagram.com/itsluanwest) · [contact@luanwest.com](mailto:contact@luanwest.com)
+[luanwest.com](https://luanwest.com) · [X](https://x.com/WST7FIGS) · [LinkedIn](https://www.linkedin.com/in/luanwest/) · [Instagram](https://www.instagram.com/itsluanwest) · [contact@luanwest.com](mailto:contact@luanwest.com)
